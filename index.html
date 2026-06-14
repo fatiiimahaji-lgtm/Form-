@@ -1,0 +1,78 @@
+<html>
+
+
+    <title>Student Information Form</title>
+    <style>
+        body{
+   background-color:pink;
+            font-family: Arial, sans-serif;
+        }
+        .container{
+         background-color:olive;
+            width: 500px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #cc3;
+            border-radius: 15px;
+        }
+
+        input, select, textarea{
+            width: 100%;
+            padding: 9px;
+            margin: 8px 0;
+        }
+
+        button{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .submit{
+            background: lightpink;
+            color: white;
+        }
+
+        .reset{
+            background: olivedrab;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h3>personal  Information</h3>
+
+    <label>First Name</label>
+    <input type="text">
+
+    <label>Last Name</label>
+    <input type="text">
+
+
+    <label>State</label>
+    <select>
+        <option>Mogadishu</option>
+        <option>Mudug</option>
+        <option>w.galbeed</option>
+    </select>
+
+    <label>Gender</label><br>
+    <input type="radio" name="gender"> female
+    <input type="radio" name="gender"> male
+    <br><br>
+
+    <label>Comments</label>
+    <textarea rows="4"></textarea>
+
+    <button class="submit">Submit</button>
+    <button class="reset">Reset</button>
+
+
+</body>
+  </form>
+</body>
+
+</html>
